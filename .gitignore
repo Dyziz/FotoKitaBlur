@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MediaPipe model - download lewat download_model.ps1
+hand_landmarker.task
+
+# Output media
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
